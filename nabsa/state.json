@@ -41796,9 +41796,9 @@
       ]
     },
     "2026-12": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "url": "https://www.nabsa.com.ar/assets/vessels_sailed_update.pdf",
-      "sha256": "ca6bf3e5f28291a7c91651af30a64ad4fd824e842eebd87e7190ec4c21c5c1c9",
+      "sha256": "eff407404e641e4afcc48b494b11e1d4738d84c0cc4411b9135c2712411aeb53",
       "rows": [
         [
           "SAN LORENZO",
@@ -41812,6 +41812,19 @@
           "VIETNAM",
           "COFCO",
           "COFCO"
+        ],
+        [
+          "SAN LORENZO",
+          "A.G.D. TIMBUES",
+          "DSI ANDROMEDA",
+          "SAILED",
+          "2026-12-01",
+          "42.147,31",
+          "WHEAT",
+          "ARGENTINA",
+          "KENYA",
+          "AGD",
+          "ANDERSONS"
         ],
         [
           "SAN LORENZO",
@@ -41880,6 +41893,45 @@
         ],
         [
           "SAN LORENZO",
+          "SAN BENITO SAN LORENZO",
+          "GINGA THRESHER",
+          "SAILED",
+          "2026-12-02",
+          "13.000,00",
+          "NEUTRALIZED SOYBEAN OIL",
+          "ARGENTINA",
+          "GUINEA",
+          "MOLINOS AGRO S.A.",
+          "IFFCO"
+        ],
+        [
+          "SAN LORENZO",
+          "SAN BENITO SAN LORENZO",
+          "GINGA THRESHER",
+          "SAILED",
+          "2026-12-02",
+          "6.000,00",
+          "SOYBEAN OIL",
+          "ARGENTINA",
+          "SENEGAL",
+          "MOLINOS AGRO S.A.",
+          "IFFCO"
+        ],
+        [
+          "SAN LORENZO",
+          "SAN BENITO SAN LORENZO",
+          "GINGA THRESHER",
+          "SAILED",
+          "2026-12-02",
+          "5.000,00",
+          "SOYBEAN OIL",
+          "ARGENTINA",
+          "NIGERIA",
+          "MOLINOS AGRO S.A.",
+          "IFFCO"
+        ],
+        [
+          "SAN LORENZO",
           "TERMINAL 6 SOUTH BERTH SAN MARTIN",
           "NESRIN AKSOY",
           "SAILED",
@@ -41888,6 +41940,19 @@
           "SOYBEANMEAL",
           "ARGENTINA",
           "GERMANY",
+          "BUNGE",
+          "BUNGE"
+        ],
+        [
+          "SAN LORENZO",
+          "RENOVA SOUTH",
+          "WL LADOGA",
+          "SAILED",
+          "2026-12-02",
+          "26.896,06",
+          "SOYBEANMEAL",
+          "ARGENTINA",
+          "MOROCCO",
           "BUNGE",
           "BUNGE"
         ],
@@ -41906,16 +41971,81 @@
         ],
         [
           "SAN LORENZO",
-          "RENOVA SOUTH",
-          "WL LADOGA",
+          "LDC TIMBUES",
+          "COOPER ISLAND",
           "SAILED",
           "2026-12-02",
-          "26.896,06",
+          "31.451,00",
+          "WHEAT",
+          "ARGENTINA",
+          "CHILE",
+          "LDC",
+          "GRANELES DE CHILE"
+        ],
+        [
+          "SAN LORENZO",
+          "LDC TIMBUES",
+          "COOPER ISLAND",
+          "SAILED",
+          "2026-12-02",
+          "8.500,00",
+          "CORN",
+          "PARAGUAY",
+          "CHILE",
+          "LDC",
+          "GRANELES DE CHILE"
+        ],
+        [
+          "SAN LORENZO",
+          "COFCO INTL. PGSM SOUTH BERTH (EX NIDERA SAN MARTIN)",
+          "AFRICAN HHB",
+          "SAILED",
+          "2026-12-02",
+          "3.849,94",
           "SOYBEANMEAL",
           "ARGENTINA",
-          "MOROCCO",
-          "BUNGE",
-          "BUNGE"
+          "LIBERIA",
+          "COFCO",
+          "SEABOARD"
+        ],
+        [
+          "SAN LORENZO",
+          "COFCO INTL. PGSM SOUTH BERTH (EX NIDERA SAN MARTIN)",
+          "AFRICAN HHB",
+          "SAILED",
+          "2026-12-02",
+          "7.148,48",
+          "CORN",
+          "ARGENTINA",
+          "LIBERIA",
+          "COFCO",
+          "SEABOARD"
+        ],
+        [
+          "SAN LORENZO",
+          "COFCO INTL. PGSM SOUTH BERTH (EX NIDERA SAN MARTIN)",
+          "AFRICAN HHB",
+          "SAILED",
+          "2026-12-02",
+          "15.000,00",
+          "CORN",
+          "ARGENTINA",
+          "CAPE VERDE",
+          "COFCO",
+          "SEABOARD"
+        ],
+        [
+          "SAN LORENZO",
+          "TERMINAL 6 SOUTH BERTH SAN MARTIN",
+          "GOLDEN STAR",
+          "SAILED",
+          "2026-12-03",
+          "16.495,32",
+          "SOYBEANMEAL",
+          "ARGENTINA",
+          "MALAYSIA",
+          "AGD",
+          "ENERFO"
         ],
         [
           "SAN LORENZO",
@@ -41957,6 +42087,84 @@
           "AMEROPA"
         ],
         [
+          "ROSARIO",
+          "UNIT VII ROSARIO",
+          "BUNUN STAR",
+          "SAILED",
+          "2026-12-01",
+          "34.340,00",
+          "WHEAT",
+          "ARGENTINA",
+          "INDONESIA",
+          "COFCO",
+          "COFCO"
+        ],
+        [
+          "ROSARIO",
+          "LDC TERMINAL GRAL. LAGOS",
+          "GREAT CLOVER",
+          "SAILED",
+          "2026-12-02",
+          "32.683,10",
+          "WHEAT",
+          "ARGENTINA",
+          "BANGLADESH",
+          "LDC",
+          "LDC"
+        ],
+        [
+          "ROSARIO",
+          "LDC TERMINAL GRAL. LAGOS",
+          "LEVANTE M",
+          "SAILED",
+          "2026-12-03",
+          "32.997,45",
+          "WHEAT",
+          "ARGENTINA",
+          "ALGERIA",
+          "LDC",
+          "LDC"
+        ],
+        [
+          "ROSARIO",
+          "LDC VGOIL BERTH GRAL. LAGOS",
+          "JIPRO NEFTIS",
+          "SAILED",
+          "2026-12-03",
+          "2.427,83",
+          "SOYBEAN OIL",
+          "PARAGUAY",
+          "BANGLADESH",
+          "LDC PARAGUAY",
+          "LDC"
+        ],
+        [
+          "ROSARIO",
+          "LDC VGOIL BERTH GRAL. LAGOS",
+          "JIPRO NEFTIS",
+          "SAILED",
+          "2026-12-03",
+          "1.872,17",
+          "SOYBEAN OIL",
+          "BOLIVIA",
+          "BANGLADESH",
+          "IOL S.A.",
+          "LDC"
+        ],
+        [
+          "ROSARIO",
+          "LDC VGOIL BERTH GRAL. LAGOS",
+          "JIPRO NEFTIS",
+          "SAILED",
+          "2026-12-03",
+          "2.500,00",
+          "SOYBEAN OIL",
+          "ARGENTINA",
+          "BANGLADESH",
+          "LDC",
+          "LDC"
+        ],
+        [
           "SAN NICOLAS",
           "SIDERAR IRON ORE) BERTH A (QUAY SOUTH) INGENIERO BUITRAGO",
           "SAPHIRA",
@@ -41994,6 +42202,19 @@
           "CHINA",
           "CHS INC.",
           "CHS INC."
+        ],
+        [
+          "CAMPANA",
+          "ODFJELL TAGSA CAMPANA",
+          "BOW PERFORMER",
+          "SAILED",
+          "2026-12-02",
+          "7.000,00",
+          "TALLOW",
+          "ARGENTINA",
+          "UNITED STATES",
+          "MARVESA",
+          "MARVESA"
         ],
         [
           "CAMPANA",
@@ -42111,26 +42332,39 @@
           "CHINA",
           "NOT AVAILABLE",
           "NOT AVAILABLE"
+        ],
+        [
+          "MONTEVIDEO(R.O.U)",
+          "PIER 8-9 (MONTEVIDEO)",
+          "WHITBY",
+          "SAILED",
+          "2026-12-03",
+          "6.550,00",
+          "FERTILIZER SOLID",
+          "SPAIN",
+          "URUGUAY",
+          "NOT AVAILABLE",
+          "NOT AVAILABLE"
         ]
       ]
     }
   },
-  "output_sha256": "8aaf9ead85b347f6eb6f21bc665236194a6f33b58f65538eec4fe226e62ce14e",
+  "output_sha256": "706faaaa9d479a4c308e63efcda2c838d605fabf1399d6bc43449fccd60b2853",
   "report": {
-    "report_date": "2026-12-03",
-    "source_rows": 24,
-    "eligible_rows": 1666,
+    "report_date": "2026-12-04",
+    "source_rows": 42,
+    "eligible_rows": 1675,
     "products": {
-      "SBM": 581,
-      "MAIZE": 723,
-      "WHEAT": 194,
+      "SBM": 583,
+      "MAIZE": 725,
+      "WHEAT": 199,
       "SORGHUM": 22,
       "SUNFLOWER": 4,
       "SOYA": 117,
       "BARLEY": 25
     },
-    "snapshot_tons": 42128097.115,
+    "snapshot_tons": 42344209.715,
     "missing_months": [],
-    "pdf_sha256": "ca6bf3e5f28291a7c91651af30a64ad4fd824e842eebd87e7190ec4c21c5c1c9"
+    "pdf_sha256": "eff407404e641e4afcc48b494b11e1d4738d84c0cc4411b9135c2712411aeb53"
   }
 }
