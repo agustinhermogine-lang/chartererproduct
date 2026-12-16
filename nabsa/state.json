@@ -41796,9 +41796,9 @@
       ]
     },
     "2026-12": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "url": "https://www.nabsa.com.ar/assets/vessels_sailed_update.pdf",
-      "sha256": "ed0f03fbe956d3d5d0e9e5fe811d46a1687df98ff5840a4524b59b7d25483f2e",
+      "sha256": "a0080a328135e0aeb5a7a54d6d6a7fb74d620b195ff8545b5bd973c4ef70b39e",
       "rows": [
         [
           "SAN LORENZO",
@@ -44364,9 +44364,9 @@
       ]
     }
   },
-  "output_sha256": "09a016509fccda220621b177f7c1848d29084013428b5bc9e93c9283e6026b0f",
+  "output_sha256": "ffbac38c58ba4e8daf881f45a3c86833d99d91fc2b5de592453f467488c03b43",
   "report": {
-    "report_date": "2026-12-14",
+    "report_date": "2026-12-15",
     "source_rows": 197,
     "eligible_rows": 1780,
     "products": {
@@ -44380,6 +44380,6 @@
     },
     "snapshot_tons": 44908744.955,
     "missing_months": [],
-    "pdf_sha256": "ed0f03fbe956d3d5d0e9e5fe811d46a1687df98ff5840a4524b59b7d25483f2e"
+    "pdf_sha256": "a0080a328135e0aeb5a7a54d6d6a7fb74d620b195ff8545b5bd973c4ef70b39e"
   }
 }
